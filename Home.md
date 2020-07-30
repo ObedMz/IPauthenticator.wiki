@@ -4,6 +4,8 @@
 Welcome to the wiki of this plugin, here you could solve your doubts, know more about the plugin, functions, installation and use.
 
 
+This wiki is written in two Languages, spanish and english!
+
 <h1>Índice </h1>
 
 * [Cómo instalar IPAuthenticator](https://github.com/ObedMz/IPauthenticator/wiki/Como-instalar--IPauthenticator)
