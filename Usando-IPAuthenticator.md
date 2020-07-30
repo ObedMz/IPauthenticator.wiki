@@ -6,7 +6,7 @@ A continuación te presento una guía detallada con los pasos a seguir para el c
 
 IPAuthenticator cuenta con una lista de comandos los cuales por su función se recomienda ejecutarlos únicamente desde consola.
 Sin embargo, si crees que tu cuenta es del todo segura, puedes habilitar la opción de usar permisos desde el servidor.
-Revisa [Permisos del plugin]() donde encontrarás la lista de permisos para cada comando.
+Revisa [Permisos del plugin](https://github.com/ObedMz/IPauthenticator/wiki/Comandos-&-Permisos) donde encontrarás la lista de permisos para cada comando.
 
 Para habilitar / deshabilitar esta opción debes hacerlo desde la config.yml del plugin.
 ```yml
