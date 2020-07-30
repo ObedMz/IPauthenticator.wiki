@@ -18,9 +18,9 @@ This wiki is written in two Languages, spanish and english!
 
 <h1>Index </h1>
 
-* [How to installIPAuthenticator](https://github.com/ObedMz/LobbySystem/wiki/How-to-install)
+* [How to installIPAuthenticator](https://github.com/ObedMz/IPauthenticator/wiki/How-to-install)
 * [How to use](https://github.com/ObedMz/LobbySystem/wiki/How-to-use)
-* [Config File](https://github.com/ObedMz/LobbySystem/wiki/Config-File)
-* [Message File](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
-* [Commands and Permissions](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
-* [Get Support](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
+* [Config File](https://github.com/ObedMz/IPauthenticator/wiki/Config-File)
+* [Message File](https://github.com/ObedMz/IPauthenticator/wiki/Message-File)
+* [Commands and Permissions](https://github.com/ObedMz/IPauthenticator/wiki/Commands-&-Permissions)
+* [Get Support](https://github.com/ObedMz/IPauthenticator/wiki/Bugs-&-Support)
