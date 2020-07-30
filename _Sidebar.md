@@ -1,5 +1,5 @@
 ## Índice
-***
+
 ➤ [Inicio](https://github.com/ObedMz/IPauthenticator/wiki)
 
 ➤ [Instalación](https://github.com/ObedMz/IPauthenticator/wiki/Como-instalar--IPauthenticator)
@@ -13,8 +13,12 @@
 ➤ [Archivo de Mensajes](https://github.com/ObedMz/IPauthenticator/wiki/Archivo-de-Mensajes)
 
 ➤ [Reportar & Soporte](https://github.com/ObedMz/IPauthenticator/wiki/Errores-&-Soporte)
-## Index
+
 ***
+
+
+## Index
+
 ➤ [Home](https://github.com/ObedMz/IPauthenticator/wiki)
 
 ➤ [How to Install](https://github.com/ObedMz/IPauthenticator/wiki/How-to-install)
