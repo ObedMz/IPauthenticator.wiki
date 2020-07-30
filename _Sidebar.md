@@ -19,7 +19,7 @@
 
 ➤ [How to Install](https://github.com/ObedMz/IPauthenticator/wiki/How-to-install)
 
-➤ [How to use](https://github.com/ObedMz/LobbySystem/wiki/How-to-use)
+➤ [How to use](https://github.com/ObedMz/IPauthenticator/wiki/How-to-use)
 
 ➤ [Commands & Permissions](https://github.com/ObedMz/IPauthenticator/wiki/Commands-&-Permissions)
 
