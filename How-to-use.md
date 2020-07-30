@@ -118,8 +118,8 @@ In case you want to delete a user's record, the plugin gives you the option to d
 ## Alerts
 
 IPAuthenticator have the option to notify that someone is trying to enter with a protected account,
-to receive this alert the players should have the permission ** ip.alert** , this permission is configurable
-and you can change it from the ** config.yml**, in the section:
+to receive this alert the players should have the permission **ip.alert** , this permission is configurable
+and you can change it from the **config.yml**, in the section:
 
 ```yml
 config:
