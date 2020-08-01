@@ -8,11 +8,11 @@
  * /ipauth list
      > Muestra todas las cuentas protegidas.
 * /ipauth addip (player) (ip)
-     > Add other IP to an account.
+     > Agrega más Ip's a una cuenta
 * /ipauth removeip (player)(ip)
-     > Remove a certain IP of an account.
+     > Remueve una IP de la lista de ips de la cuenta.
 * /ipauth listip (player)
-     > Show the list of IP.
+     > Muestra la lista de IP's de una cuenta.
 * /ipauth history (player)
      > Muestra el historial de intentos fallidos de la cuenta.
 * /ipauth purge (player)
