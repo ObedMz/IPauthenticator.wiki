@@ -23,6 +23,22 @@ message:
     arguments: "&cArgumentos insuficientes usa: /ipauth unban <ip>"
     success:  "&aHas unbaneado la ip: %ip%"
     error: "&aEsta ip no se encuentra baneada."
+  addip:
+    arguments: "&cArgumentos insuficientes usa: /ipauth addip <player> <ip>"
+    success: "&aHas agregado la IP: %ip% a la cuenta de %player%"
+    already: "&cEsta IP ya se encuentra en la lista."
+    error: "&cEste usuario no es encuentra en la lista de cuentas protegidas."
+  removeip:
+    arguments: "&cArgumentos insuficientes usa: /ipauth removeip <player> <ip>"
+    success:  "&aLa IP: %ip% fue removida de la cuenta de %player%"
+    error: "&aEsta IP no esta en la lista, usa: /ipauth listip %player%"
+    errorv2: "&aEste usuario no es encuentra en la lista de cuentas protegidas.."
+  listip:
+    arguments: "&cnot enough arguments, use: /ipauth listip <player>"
+    header: "&a================="
+    rows: "&a%ip%"
+    footer: "&a================="
+    error: "&cThis user is not in the list of protected accounts."
   purge:
     arguments: "&cArgumentos insuficientes usa: /ipauth purge <player>"
     success: "&aHas limpiado el historial de %player%"
