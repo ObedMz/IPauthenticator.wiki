@@ -48,7 +48,7 @@ IPAuthenticator te da la opción de hacerlo mediante el siguiente comando:
 
 **Nota**:
 * Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
-desde el servidor, debes tener el permiso **ipauth.addip** y la opción **onlyconsole** desactivada.
+desde el servidor, debes tener el permiso **ipauth.ipadd** y la opción **onlyconsole** desactivada.
 
 
 ## Eliminando una IP
@@ -59,7 +59,7 @@ puedes fácilmente eliminarla ejecutando el siguiente comando:
 
 **Nota**:
 * Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
-desde el servidor, debes tener el permiso **ipauth.removeip** y la opción **onlyconsole** desactivada.
+desde el servidor, debes tener el permiso **ipauth.ipremove** y la opción **onlyconsole** desactivada.
 
 
 ## Listando IP's
@@ -69,7 +69,7 @@ Si deseas saber que IP's están asociadas a tu cuenta, usa el comando:
 
 **Nota**:
 * Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
-desde el servidor, debes tener el permiso **ipauth.listip** y la opción **onlyconsole** desactivada.
+desde el servidor, debes tener el permiso **ipauth.iplist** y la opción **onlyconsole** desactivada.
 
 
 ## Eliminando una cuenta
