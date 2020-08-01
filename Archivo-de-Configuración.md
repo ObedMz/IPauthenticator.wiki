@@ -11,8 +11,12 @@ config:
 ## Ejecuta un comando personalizable cuando la ip alcance el numero máximo de intentos, recuerda que es sin el "/"
   ban_command: "ipauth ban %ip%" 
 ## Lista de cuentas protegidas
-  players:
-    - "player,192.168.0.1"
+ players:
+    - "player"
+## Lista de IP's de un jugador.
+  accounts-ip:
+    player:
+        - "1.27.0.01"
 ## Lista de cuentas baneadas
   banned_ips:
     - "12.12.12.12"
