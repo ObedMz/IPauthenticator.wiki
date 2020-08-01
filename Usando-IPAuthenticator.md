@@ -24,21 +24,52 @@ Para poder agregar una cuenta a la lista de cuentas protegidas, puedes usar el s
 
 Deberás de especificar el usuario al que deseas agregar seguido de su IP.
 
-Puedes agregar un jugador directamente desde la **config.yml** del plugin **(No recomendable)**
-
-para hacerlo debes ir al archivo en cuestión y agregarlo a la lista **config.players**
-
 
 ```yml
 config:
   players:  ##list of players.
-    - "player,192.168.0.1"
+    - "notch"
+  accounts-ip:
+    notch:
+      - "1.27.0.01"
 
 ```
 
 **Nota**:
 * Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
 desde el servidor, debes tener el permiso **ipauth.add** y la opción **onlyconsole** desactivada.
+
+
+## Agregando más IP's
+
+Si por alguna razón deseas agregar más IP's con las que tu cuenta pueda ingresar,
+IPAuthenticator te da la opción de hacerlo mediante el siguiente comando:
+* **/ipauth addip (player) (ip)**
+
+**Nota**:
+* Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
+desde el servidor, debes tener el permiso **ipauth.addip** y la opción **onlyconsole** desactivada.
+
+
+## Eliminando una IP
+
+En el caso de que te hayas equivocado o que ya no necesites tener cierta IP asociada a tu cuenta,
+puedes fácilmente eliminarla ejecutando el siguiente comando:
+* **/ipauth removeip (player) (ip)**
+
+**Nota**:
+* Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
+desde el servidor, debes tener el permiso **ipauth.removeip** y la opción **onlyconsole** desactivada.
+
+
+## Listando IP's
+
+Si deseas saber que IP's están asociadas a tu cuenta, usa el comando:
+* **/ipauth listip (player) (ip)**
+
+**Nota**:
+* Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
+desde el servidor, debes tener el permiso **ipauth.listip** y la opción **onlyconsole** desactivada.
 
 
 ## Eliminando una cuenta
@@ -56,7 +87,7 @@ para hacerlo debes ir al archivo en cuestión y removerlo de la lista **config.p
 ```yml
 config:
   players:  ##list of players.
-    - "player,192.168.0.1"
+    - "player"
 
 ```
 
