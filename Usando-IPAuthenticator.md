@@ -65,7 +65,7 @@ desde el servidor, debes tener el permiso **ipauth.ipremove** y la opción **onl
 ## Listando IP's
 
 Si deseas saber que IP's están asociadas a tu cuenta, usa el comando:
-* **/ipauth listip (player) (ip)**
+* **/ipauth listip (player)**
 
 **Nota**:
 * Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
