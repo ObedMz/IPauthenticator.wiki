@@ -7,6 +7,12 @@
      > Elimina una cuenta de la lista.
  * /ipauth list
      > Muestra todas las cuentas protegidas.
+* /ipauth addip (player) (ip)
+     > Add other IP to an account.
+* /ipauth removeip (player)(ip)
+     > Remove a certain IP of an account.
+* /ipauth listip (player)
+     > Show the list of IP.
 * /ipauth history (player)
      > Muestra el historial de intentos fallidos de la cuenta.
 * /ipauth purge (player)
@@ -30,3 +36,6 @@
   * ipauth.list
   * ipauth.history
   * ipauth.purge
+  * ipauth.ipadd
+  * ipauth.ipremove
+  * ipauth.iplist
