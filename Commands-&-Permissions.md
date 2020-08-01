@@ -5,8 +5,14 @@
      > Add a player and his IP to the list of protected accounts
 * /ipauth remove (player)
      > Remove a player and his IP of the list of protected accounts
- * /ipauth list
+* /ipauth list
      > List all players who are in the list of protected accounts
+* /ipauth addip (player) (ip)
+     > Add other IP to an account.
+* /ipauth removeip (player)(ip)
+     > Remove a certain IP of an account.
+* /ipauth listip (player)
+     > Show the list of IP.
 * /ipauth history (player)
      > Show a list of failed attempts in the account.
 * /ipauth purge (player)
@@ -30,3 +36,6 @@
   * ipauth.list
   * ipauth.history
   * ipauth.purge
+  * ipauth.ipadd
+  * ipauth.ipremove
+  * ipauth.iplist
