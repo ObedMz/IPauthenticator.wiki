@@ -35,7 +35,10 @@ To do this you must go to the file in question and add it to the list **config.p
 ```yml
 config:
   players:  ##list of players.
-    - "player,192.168.0.1"
+    - "notch"
+  accounts-ip:
+     notch:
+       - "127.0.0.1"
 
 ```
 
@@ -43,7 +46,36 @@ config:
 * In order to use this command, you need to execute the command from the console, or from the server using the permission **ipauth.add**
  and disable the option of **onlyconsole** in **config.yml**
 
+## Adding more IP's
 
+If for any reason you want to add other IP's for an account, you can do it using this command:
+* **/ipauth addip (player) (ip)**
+
+**Note**:
+* In order to use this command, you need to execute the command from the console or from the server using the permission **ipauth.ipadd**
+ and disable the option of **onlyconsole** in **config.yml**
+
+
+## Deleting an IP
+
+In case you want to delete a certain IP of the IP list from the accounts,
+you can do it executing the next command:
+* **/ipauth removeip (player) (ip)**
+
+**Nota**:
+* Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
+desde el servidor, debes tener el permiso **ipauth.ipremove** y la opción **onlyconsole** desactivada.
+
+
+## Listing IP's
+
+If you want to know what are the IP's 
+Si deseas saber que IP's están associated to your account , use this command:
+* **/ipauth listip (player)**
+
+**Nota**:
+* Para usar este comando debes hacerlo desde consola, en caso de que quieras hacerlo
+desde el servidor, debes tener el permiso **ipauth.iplist** y la opción **onlyconsole** desactivada.
 
 ## Deleting an account
 
